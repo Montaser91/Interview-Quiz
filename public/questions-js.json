@@ -1,0 +1,810 @@
+[
+  {
+    "question": "What is JavaScript primarily used for in web development?",
+    "choice1": "Styling web pages",
+    "choice2": "Creating server databases",
+    "choice3": "Adding interactivity to web pages",
+    "choice4": "Defining document structure",
+    "answer": 3
+  },
+  {
+    "question": "Which keyword is used to declare a variable in JavaScript?",
+    "choice1": "var",
+    "choice2": "let",
+    "choice3": "const",
+    "choice4": "All of the above",
+    "answer": 4
+  },
+  {
+    "question": "Which of the following is NOT a JavaScript data type?",
+    "choice1": "string",
+    "choice2": "boolean",
+    "choice3": "float",
+    "choice4": "undefined",
+    "answer": 3
+  },
+  {
+    "question": "How do you write 'Hello World' in an alert box?",
+    "choice1": "alert('Hello World');",
+    "choice2": "msg('Hello World');",
+    "choice3": "alertBox('Hello World');",
+    "choice4": "prompt('Hello World');",
+    "answer": 1
+  },
+  {
+    "question": "How do you create a function in JavaScript?",
+    "choice1": "function myFunction()",
+    "choice2": "function:myFunction()",
+    "choice3": "function = myFunction()",
+    "choice4": "create myFunction()",
+    "answer": 1
+  },
+  {
+    "question": "How do you call a function named 'myFunction'?",
+    "choice1": "call myFunction()",
+    "choice2": "myFunction()",
+    "choice3": "call function myFunction()",
+    "choice4": "execute myFunction()",
+    "answer": 2
+  },
+  {
+    "question": "How do you write an IF statement in JavaScript?",
+    "choice1": "if i = 5 then",
+    "choice2": "if (i == 5)",
+    "choice3": "if i == 5",
+    "choice4": "if (i = 5)",
+    "answer": 2
+  },
+  {
+    "question": "How do you write a FOR loop in JavaScript?",
+    "choice1": "for (i = 0; i <= 5; i++)",
+    "choice2": "for i = 1 to 5",
+    "choice3": "for (i <= 5; i++)",
+    "choice4": "loop (i = 0; i <= 5)",
+    "answer": 1
+  },
+  {
+    "question": "How can you add a comment in JavaScript?",
+    "choice1": "// This is a comment",
+    "choice2": "' This is a comment",
+    "choice3": "<!-- This is a comment -->",
+    "choice4": "/* This is a comment */",
+    "answer": 1
+  },
+  {
+    "question": "What is the correct way to write a JavaScript array?",
+    "choice1": "var colors = ['red', 'green', 'blue']",
+    "choice2": "var colors = (1:'red', 2:'green', 3:'blue')",
+    "choice3": "var colors = {red, green, blue}",
+    "choice4": "var colors = 'red', 'green', 'blue'",
+    "answer": 1
+  },
+  {
+    "question": "How do you find the number of elements in an array?",
+    "choice1": "arr.length",
+    "choice2": "arr.size",
+    "choice3": "arr.count",
+    "choice4": "arr.index",
+    "answer": 1
+  },
+  {
+    "question": "How do you access the first element of an array?",
+    "choice1": "arr[0]",
+    "choice2": "arr.first()",
+    "choice3": "arr(0)",
+    "choice4": "arr.first",
+    "answer": 1
+  },
+  {
+    "question": "Which operator is used to assign a value to a variable?",
+    "choice1": "=",
+    "choice2": "==",
+    "choice3": "===", 
+    "choice4": "->",
+    "answer": 1
+  },
+  {
+    "question": "What will the expression 5 == '5' return?",
+    "choice1": "true",
+    "choice2": "false",
+    "choice3": "undefined",
+    "choice4": "error",
+    "answer": 1
+  },
+  {
+    "question": "What will the expression 5 === '5' return?",
+    "choice1": "true",
+    "choice2": "false",
+    "choice3": "undefined",
+    "choice4": "null",
+    "answer": 2
+  },
+  {
+    "question": "How do you declare a JavaScript object?",
+    "choice1": "var obj = []",
+    "choice2": "var obj = {}",
+    "choice3": "var obj = ()",
+    "choice4": "var obj = ''",
+    "answer": 2
+  },
+  {
+    "question": "How do you access an object property?",
+    "choice1": "object.property",
+    "choice2": "object[property]",
+    "choice3": "object->property",
+    "choice4": "Both 1 and 2",
+    "answer": 4
+  },
+  {
+    "question": "What is the purpose of the 'this' keyword in JavaScript?",
+    "choice1": "Refers to the current function",
+    "choice2": "Refers to the current object",
+    "choice3": "Refers to the global scope",
+    "choice4": "Refers to the previous statement",
+    "answer": 2
+  },
+  {
+    "question": "What does 'NaN' stand for in JavaScript?",
+    "choice1": "Not a Number",
+    "choice2": "Null and None",
+    "choice3": "New Array Notation",
+    "choice4": "No Assignment Name",
+    "answer": 1
+  },
+  {
+    "question": "What is the result of typeof null?",
+    "choice1": "null",
+    "choice2": "object",
+    "choice3": "undefined",
+    "choice4": "error",
+    "answer": 2
+  },
+  {
+    "question": "Which method converts a JSON object into a string?",
+    "choice1": "JSON.stringify()",
+    "choice2": "JSON.parse()",
+    "choice3": "JSON.toObject()",
+    "choice4": "JSON.toString()",
+    "answer": 1
+  },
+  {
+    "question": "Which method converts a JSON string into a JavaScript object?",
+    "choice1": "JSON.stringify()",
+    "choice2": "JSON.parse()",
+    "choice3": "JSON.toObject()",
+    "choice4": "JSON.fromString()",
+    "answer": 2
+  },
+  {
+    "question": "How do you round a number to the nearest integer?",
+    "choice1": "Math.round()",
+    "choice2": "Math.ceil()",
+    "choice3": "Math.floor()",
+    "choice4": "Math.abs()",
+    "answer": 1
+  },
+  {
+    "question": "What does Math.random() return?",
+    "choice1": "A random integer between 1 and 10",
+    "choice2": "A random number between 0 and 1",
+    "choice3": "A random number between 1 and 100",
+    "choice4": "A random boolean",
+    "answer": 2
+  },
+  {
+    "question": "Which built-in method returns the character at a specified index?",
+    "choice1": "charAt()",
+    "choice2": "getChar()",
+    "choice3": "characterAt()",
+    "choice4": "indexChar()",
+    "answer": 1
+  },
+  {
+    "question": "How do you convert a string to uppercase?",
+    "choice1": "toUpperCase()",
+    "choice2": "upper()",
+    "choice3": "toUpper()",
+    "choice4": "changeCase('upper')",
+    "answer": 1
+  },
+  {
+    "question": "Which method adds one or more elements to the end of an array?",
+    "choice1": "push()",
+    "choice2": "append()",
+    "choice3": "add()",
+    "choice4": "insert()",
+    "answer": 1
+  },
+  {
+    "question": "Which method removes the last element from an array?",
+    "choice1": "pop()",
+    "choice2": "remove()",
+    "choice3": "delete()",
+    "choice4": "cut()",
+    "answer": 1
+  },
+  {
+    "question": "Which method joins all elements of an array into a string?",
+    "choice1": "join()",
+    "choice2": "concat()",
+    "choice3": "toString()",
+    "choice4": "merge()",
+    "answer": 1
+  },
+  {
+    "question": "Which method returns a new array with elements that pass a test?",
+    "choice1": "filter()",
+    "choice2": "find()",
+    "choice3": "map()",
+    "choice4": "some()",
+    "answer": 1
+  },
+  {
+    "question": "Which method executes a function for each array element?",
+    "choice1": "forEach()",
+    "choice2": "each()",
+    "choice3": "loop()",
+    "choice4": "map()",
+    "answer": 1
+  },
+  {
+    "question": "Which method creates a new array by transforming each element?",
+    "choice1": "map()",
+    "choice2": "transform()",
+    "choice3": "forEach()",
+    "choice4": "modify()",
+    "answer": 1
+  },
+  {
+    "question": "What is the result of '5' + 3?",
+    "choice1": "8",
+    "choice2": "53",
+    "choice3": "error",
+    "choice4": "undefined",
+    "answer": 2
+  },
+  {
+    "question": "What is the result of '5' - 3?",
+    "choice1": "2",
+    "choice2": "53",
+    "choice3": "error",
+    "choice4": "undefined",
+    "answer": 1
+  },
+  {
+    "question": "Which keyword is used to exit a loop early?",
+    "choice1": "break",
+    "choice2": "stop",
+    "choice3": "exit",
+    "choice4": "return",
+    "answer": 1
+  },
+  {
+    "question": "Which keyword skips to the next iteration of a loop?",
+    "choice1": "continue",
+    "choice2": "skip",
+    "choice3": "next",
+    "choice4": "jump",
+    "answer": 1
+  },
+  {
+    "question": "What is the correct syntax for a ternary operator?",
+    "choice1": "condition ? val1 : val2",
+    "choice2": "if (condition) val1 else val2",
+    "choice3": "condition : val1 ? val2",
+    "choice4": "condition ? val1 ? val2",
+    "answer": 1
+  },
+  {
+    "question": "What does the 'debugger' statement do?",
+    "choice1": "Stops execution if debugger is attached",
+    "choice2": "Prints debug info",
+    "choice3": "Logs to console",
+    "choice4": "Enables debugging mode",
+    "answer": 1
+  },
+  {
+    "question": "Which object is used to work with dates in JavaScript?",
+    "choice1": "Date",
+    "choice2": "Time",
+    "choice3": "Moment",
+    "choice4": "Calendar",
+    "answer": 1
+  },
+  {
+    "question": "How do you create a new Date object for now?",
+    "choice1": "new Date()",
+    "choice2": "Date.now()",
+    "choice3": "Date()",
+    "choice4": "getToday()",
+    "answer": 1
+  },
+  {
+    "question": "Which method returns the current timestamp in milliseconds?",
+    "choice1": "Date.now()",
+    "choice2": "new Date().getTime()",
+    "choice3": "Both 1 and 2",
+    "choice4": "Date.timestamp()",
+    "answer": 3
+  },
+  {
+    "question": "What is the scope of a variable declared with 'let'?",
+    "choice1": "Global",
+    "choice2": "Function-scoped",
+    "choice3": "Block-scoped",
+    "choice4": "File-scoped",
+    "answer": 3
+  },
+  {
+    "question": "What is the scope of a variable declared with 'var'?",
+    "choice1": "Block-scoped",
+    "choice2": "Function-scoped",
+    "choice3": "Global only",
+    "choice4": "Module-scoped",
+    "answer": 2
+  },
+  {
+    "question": "What is the scope of a variable declared with 'const'?",
+    "choice1": "Block-scoped",
+    "choice2": "Function-scoped",
+    "choice3": "Global only",
+    "choice4": "Unscoped",
+    "answer": 1
+  },
+  {
+    "question": "Can you reassign a variable declared with 'const'?",
+    "choice1": "Yes",
+    "choice2": "Only if it's an object",
+    "choice3": "No",
+    "choice4": "Only in functions",
+    "answer": 3
+  },
+  {
+    "question": "What is a closure in JavaScript?",
+    "choice1": "A closed HTML tag",
+    "choice2": "A function with access to outer function's variables",
+    "choice3": "A deleted variable",
+    "choice4": "A built-in method",
+    "answer": 2
+  },
+  {
+    "question": "What does 'hoisting' mean in JavaScript?",
+    "choice1": "Moving declarations to the top",
+    "choice2": "Lifting values",
+    "choice3": "Raising errors",
+    "choice4": "Optimizing code",
+    "answer": 1
+  },
+  {
+    "question": "Are function declarations hoisted?",
+    "choice1": "Yes",
+    "choice2": "No",
+    "choice3": "Only in strict mode",
+    "choice4": "Only if named",
+    "answer": 1
+  },
+  {
+    "question": "Are variable assignments hoisted?",
+    "choice1": "Yes",
+    "choice2": "No",
+    "choice3": "Only for var",
+    "choice4": "Only for let",
+    "answer": 2
+  },
+  {
+    "question": "What is the output of console.log(x); var x = 5;?",
+    "choice1": "5",
+    "choice2": "undefined",
+    "choice3": "error",
+    "choice4": "null",
+    "answer": 2
+  },
+  {
+    "question": "What is the output of console.log(x); let x = 5;?",
+    "choice1": "5",
+    "choice2": "undefined",
+    "choice3": "error",
+    "choice4": "null",
+    "answer": 3
+  },
+  {
+    "question": "Which method is used to prevent the default behavior of an event?",
+    "choice1": "preventDefault()",
+    "choice2": "stop()",
+    "choice3": "cancel()",
+    "choice4": "halt()",
+    "answer": 1
+  },
+  {
+    "question": "How do you add an event listener in JavaScript?",
+    "choice1": "element.addEventListener()",
+    "choice2": "element.attachEvent()",
+    "choice3": "element.on('click', handler)",
+    "choice4": "addEvent(element)",
+    "answer": 1
+  },
+  {
+    "question": "What does 'addEventListener' require at minimum?",
+    "choice1": "Event type and callback",
+    "choice2": "Event type, element, and callback",
+    "choice3": "Callback only",
+    "choice4": "Event type and element",
+    "answer": 1
+  },
+  {
+    "question": "Which event fires when a page finishes loading?",
+    "choice1": "onload",
+    "choice2": "onready",
+    "choice3": "oncomplete",
+    "choice4": "onstart",
+    "answer": 1
+  },
+  {
+    "question": "What is the correct way to write a single-line comment?",
+    "choice1": "// comment",
+    "choice2": "/* comment */",
+    "choice3": "<!-- comment -->",
+    "choice4": "'' comment",
+    "answer": 1
+  },
+  {
+    "question": "What is the correct way to write a multi-line comment?",
+    "choice1": "/* comment */",
+    "choice2": "// comment //",
+    "choice3": "<!-- comment -->",
+    "choice4": "'' comment ''",
+    "answer": 1
+  },
+  {
+    "question": "Which symbol is used for strict equality?",
+    "choice1": "==",
+    "choice2": "=",
+    "choice3": "===",
+    "choice4": "!==",
+    "answer": 3
+  },
+  {
+    "question": "Which symbol is used for inequality?",
+    "choice1": "<>",
+    "choice2": "!=",
+    "choice3": "!==",
+    "choice4": "Both 2 and 3",
+    "answer": 4
+  },
+  {
+    "question": "What does 'JSON' stand for?",
+    "choice1": "JavaScript Script Object Notation",
+    "choice2": "JavaScript Object Notation",
+    "choice3": "Java Standard Output Name",
+    "choice4": "JavaScript Output System",
+    "answer": 2
+  },
+  {
+    "question": "Which method is used to handle errors in JavaScript?",
+    "choice1": "try...catch",
+    "choice2": "error()",
+    "choice3": "catchError()",
+    "choice4": "handle()",
+    "answer": 1
+  },
+  {
+    "question": "What does 'throw' do in JavaScript?",
+    "choice1": "Logs an error",
+    "choice2": "Stops the program",
+    "choice3": "Creates a custom error",
+    "choice4": "Skips a function",
+    "answer": 3
+  },
+  {
+    "question": "What is the purpose of 'use strict'?",
+    "choice1": "Enables strict parsing and error handling",
+    "choice2": "Disables JavaScript",
+    "choice3": "Speeds up execution",
+    "choice4": "Enables ES6 features",
+    "answer": 1
+  },
+  {
+    "question": "Which of the following is a falsy value?",
+    "choice1": "0",
+    "choice2": "''",
+    "choice3": "null",
+    "choice4": "All of the above",
+    "answer": 4
+  },
+  {
+    "question": "Which of the following is a truthy value?",
+    "choice1": "1",
+    "choice2": "[]",
+    "choice3": "{}",
+    "choice4": "All of the above",
+    "answer": 4
+  },
+  {
+    "question": "What does the 'typeof' operator return for a function?",
+    "choice1": "function",
+    "choice2": "object",
+    "choice3": "method",
+    "choice4": "code",
+    "answer": 1
+  },
+  {
+    "question": "How do you check if a variable is an array?",
+    "choice1": "Array.isArray()",
+    "choice2": "typeof arr == 'array'",
+    "choice3": "arr.isArray()",
+    "choice4": "instanceof Array",
+    "answer": 1
+  },
+  {
+    "question": "What does 'null' represent in JavaScript?",
+    "choice1": "An empty object pointer",
+    "choice2": "Zero",
+    "choice3": "Undefined",
+    "choice4": "False",
+    "answer": 1
+  },
+  {
+    "question": "What does 'undefined' mean?",
+    "choice1": "Variable declared but not assigned",
+    "choice2": "Variable not declared",
+    "choice3": "Value is null",
+    "choice4": "Error in code",
+    "answer": 1
+  },
+  {
+    "question": "Which method removes the first element from an array?",
+    "choice1": "shift()",
+    "choice2": "pop()",
+    "choice3": "remove()",
+    "choice4": "delete()",
+    "answer": 1
+  },
+  {
+    "question": "Which method adds elements to the beginning of an array?",
+    "choice1": "unshift()",
+    "choice2": "push()",
+    "choice3": "add()",
+    "choice4": "prepend()",
+    "answer": 1
+  },
+  {
+    "question": "Which method returns the index of the first occurrence of a value?",
+    "choice1": "indexOf()",
+    "choice2": "findIndex()",
+    "choice3": "search()",
+    "choice4": "locate()",
+    "answer": 1
+  },
+  {
+    "question": "Which method checks if an array includes a certain value?",
+    "choice1": "includes()",
+    "choice2": "has()",
+    "choice3": "contains()",
+    "choice4": "find()",
+    "answer": 1
+  },
+  {
+    "question": "What is the result of Boolean('')?",
+    "choice1": "true",
+    "choice2": "false",
+    "choice3": "undefined",
+    "choice4": "null",
+    "answer": 2
+  },
+  {
+    "question": "What is the result of Boolean(0)?",
+    "choice1": "true",
+    "choice2": "false",
+    "choice3": "undefined",
+    "choice4": "null",
+    "answer": 2
+  },
+  {
+    "question": "Which method splits a string into an array?",
+    "choice1": "split()",
+    "choice2": "explode()",
+    "choice3": "toArray()",
+    "choice4": "chunk()",
+    "answer": 1
+  },
+  {
+    "question": "Which method returns a portion of an array?",
+    "choice1": "slice()",
+    "choice2": "splice()",
+    "choice3": "split()",
+    "choice4": "cut()",
+    "answer": 1
+  },
+  {
+    "question": "Which method changes the contents of an array by removing or replacing elements?",
+    "choice1": "splice()",
+    "choice2": "slice()",
+    "choice3": "remove()",
+    "choice4": "delete()",
+    "answer": 1
+  },
+  {
+    "question": "What is the result of 0.1 + 0.2 === 0.3?",
+    "choice1": "true",
+    "choice2": "false",
+    "choice3": "undefined",
+    "choice4": "error",
+    "answer": 2
+  },
+  {
+    "question": "How do you create a deep copy of an object?",
+    "choice1": "JSON.parse(JSON.stringify(obj))",
+    "choice2": "Object.assign()",
+    "choice3": "Spread operator {...obj}",
+    "choice4": "clone(obj)",
+    "answer": 1
+  },
+  {
+    "question": "Which operator is used for optional chaining?",
+    "choice1": "?",
+    "choice2": "??",
+    "choice3": "?.",
+    "choice4": "||",
+    "answer": 3
+  },
+  {
+    "question": "Which operator is the nullish coalescing operator?",
+    "choice1": "??",
+    "choice2": "||",
+    "choice3": "?.",
+    "choice4": "??=",
+    "answer": 1
+  },
+  {
+    "question": "What does 'IIFE' stand for?",
+    "choice1": "Immediately Invoked Function Expression",
+    "choice2": "Instant Invokable Function Execution",
+    "choice3": "Inline Function Execution",
+    "choice4": "Independent Invokable Functional Entity",
+    "answer": 1
+  },
+  {
+    "question": "How do you write an IIFE?",
+    "choice1": "(function(){})();",
+    "choice2": "function(){}.call();",
+    "choice3": "new Function();",
+    "choice4": "invoke(function)",
+    "answer": 1
+  },
+  {
+    "question": "Which method is used to format numbers as currency?",
+    "choice1": "Number.prototype.toLocaleString()",
+    "choice2": "Number.format()",
+    "choice3": "formatCurrency()",
+    "choice4": "currency()",
+    "answer": 1
+  },
+  {
+    "question": "Which object provides browser history?",
+    "choice1": "history",
+    "choice2": "location",
+    "choice3": "window",
+    "choice4": "navigator",
+    "answer": 1
+  },
+  {
+    "question": "Which object contains information about the browser?",
+    "choice1": "navigator",
+    "choice2": "browser",
+    "choice3": "window",
+    "choice4": "agent",
+    "answer": 1
+  },
+  {
+    "question": "What does 'localStorage' allow you to do?",
+    "choice1": "Store data with no expiration",
+    "choice2": "Store data for one session",
+    "choice3": "Access server files",
+    "choice4": "Cache images",
+    "answer": 1
+  },
+  {
+    "question": "What does 'sessionStorage' do?",
+    "choice1": "Stores data for one session",
+    "choice2": "Stores data permanently",
+    "choice3": "Stores data on the server",
+    "choice4": "Stores cookies",
+    "answer": 1
+  },
+  {
+    "question": "Which method removes an item from localStorage?",
+    "choice1": "removeItem()",
+    "choice2": "delete()",
+    "choice3": "clear()",
+    "choice4": "erase()",
+    "answer": 1
+  },
+  {
+    "question": "Which method clears all items from localStorage?",
+    "choice1": "clear()",
+    "choice2": "removeAll()",
+    "choice3": "delete()",
+    "choice4": "wipe()",
+    "answer": 1
+  },
+  {
+    "question": "What is the global object in a browser?",
+    "choice1": "window",
+    "choice2": "global",
+    "choice3": "document",
+    "choice4": "browser",
+    "answer": 1
+  },
+  {
+    "question": "What does 'document' refer to in JavaScript?",
+    "choice1": "The HTML page",
+    "choice2": "A text file",
+    "choice3": "A JavaScript file",
+    "choice4": "A database",
+    "answer": 1
+  },
+  {
+    "question": "Which method finds an element by its ID?",
+    "choice1": "document.getElementById()",
+    "choice2": "document.querySelector()",
+    "choice3": "document.find()",
+    "choice4": "document.getElement('id')",
+    "answer": 1
+  },
+  {
+    "question": "Which method returns the first element that matches a CSS selector?",
+    "choice1": "document.querySelector()",
+    "choice2": "document.getElementById()",
+    "choice3": "document.getElementBySelector()",
+    "choice4": "document.find()",
+    "answer": 1
+  },
+  {
+    "question": "Which method returns all elements that match a CSS selector?",
+    "choice1": "document.querySelectorAll()",
+    "choice2": "document.getElementsByClassName()",
+    "choice3": "document.find()",
+    "choice4": "document.search()",
+    "answer": 1
+  },
+  {
+    "question": "What does 'NaN' === NaN return?",
+    "choice1": "true",
+    "choice2": "false",
+    "choice3": "undefined",
+    "choice4": "error",
+    "answer": 2
+  },
+  {
+    "question": "Which function converts a string to an integer?",
+    "choice1": "parseInt()",
+    "choice2": "toInteger()",
+    "choice3": "Number()",
+    "choice4": "int()",
+    "answer": 1
+  },
+  {
+    "question": "Which function converts a string to a floating-point number?",
+    "choice1": "parseFloat()",
+    "choice2": "toDecimal()",
+    "choice3": "Number()",
+    "choice4": "float()",
+    "answer": 1
+  },
+  {
+    "question": "What is the result of typeof []?",
+    "choice1": "array",
+    "choice2": "object",
+    "choice3": "list",
+    "choice4": "undefined",
+    "answer": 2
+  },
+  {
+    "question": "Which syntax defines a template literal?",
+    "choice1": "`Hello ${name}`",
+    "choice2": "'Hello ' + name",
+    "choice3": "\"Hello \" + name",
+    "choice4": "Hello {name}",
+    "answer": 1
+  }
+]

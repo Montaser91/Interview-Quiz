@@ -1,0 +1,814 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "choice1": "Hyper Text Markup Language",
+    "choice2": "High Tech Modern Language",
+    "choice3": "Home Tool Markup Language",
+    "choice4": "Hyper Transfer Markup Language",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines the root of an HTML document?",
+    "choice1": "<head>",
+    "choice2": "<html>",
+    "choice3": "<body>",
+    "choice4": "<document>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag contains metadata about the document?",
+    "choice1": "<body>",
+    "choice2": "<html>",
+    "choice3": "<head>",
+    "choice4": "<meta>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag defines the visible content of a webpage?",
+    "choice1": "<body>",
+    "choice2": "<html>",
+    "choice3": "<content>",
+    "choice4": "<page>",
+    "answer": 1
+  },
+  {
+    "question": "What is the correct HTML for creating a hyperlink?",
+    "choice1": "<a href='url'>Link</a>",
+    "choice2": "<link>url</link>",
+    "choice3": "<href>url</href>",
+    "choice4": "<url>Link</url>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag is used to insert an image?",
+    "choice1": "<img>",
+    "choice2": "<image>",
+    "choice3": "<pic>",
+    "choice4": "<photo>",
+    "answer": 1
+  },
+  {
+    "question": "Which attribute specifies the image source?",
+    "choice1": "alt",
+    "choice2": "src",
+    "choice3": "href",
+    "choice4": "link",
+    "answer": 2
+  },
+  {
+    "question": "How do you create a numbered list in HTML?",
+    "choice1": "<ul>",
+    "choice2": "<ol>",
+    "choice3": "<dl>",
+    "choice4": "<list>",
+    "answer": 2
+  },
+  {
+    "question": "How do you create a bulleted list in HTML?",
+    "choice1": "<ol>",
+    "choice2": "<ul>",
+    "choice3": "<dl>",
+    "choice4": "<list>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag defines a list item?",
+    "choice1": "<li>",
+    "choice2": "<item>",
+    "choice3": "<list>",
+    "choice4": "<element>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a table?",
+    "choice1": "<table>",
+    "choice2": "<tbl>",
+    "choice3": "<tab>",
+    "choice4": "<grid>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a table row?",
+    "choice1": "<tr>",
+    "choice2": "<td>",
+    "choice3": "<th>",
+    "choice4": "<row>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a table header cell?",
+    "choice1": "<td>",
+    "choice2": "<th>",
+    "choice3": "<cell>",
+    "choice4": "<header>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag defines a table data cell?",
+    "choice1": "<th>",
+    "choice2": "<td>",
+    "choice3": "<data>",
+    "choice4": "<cell>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag groups the body content in a table?",
+    "choice1": "<tbody>",
+    "choice2": "<body>",
+    "choice3": "<content>",
+    "choice4": "<main>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag is used for a line break?",
+    "choice1": "<br>",
+    "choice2": "<break>",
+    "choice3": "<lb>",
+    "choice4": "<newline>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag inserts a horizontal rule?",
+    "choice1": "<hr>",
+    "choice2": "<line>",
+    "choice3": "<rule>",
+    "choice4": "<break>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a paragraph?",
+    "choice1": "<p>",
+    "choice2": "<para>",
+    "choice3": "<paragraph>",
+    "choice4": "<text>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag is used to define bold text?",
+    "choice1": "<b>",
+    "choice2": "<strong>",
+    "choice3": "Both <b> and <strong>",
+    "choice4": "<bold>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag is used to define italic text?",
+    "choice1": "<i>",
+    "choice2": "<em>",
+    "choice3": "Both <i> and <em>",
+    "choice4": "<italic>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag defines emphasized text?",
+    "choice1": "<em>",
+    "choice2": "<i>",
+    "choice3": "<strong>",
+    "choice4": "<emphasis>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines strongly important text?",
+    "choice1": "<strong>",
+    "choice2": "<b>",
+    "choice3": "<important>",
+    "choice4": "<em>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines underlined text?",
+    "choice1": "<u>",
+    "choice2": "<underline>",
+    "choice3": "<mark>",
+    "choice4": "<ins>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines highlighted text?",
+    "choice1": "<mark>",
+    "choice2": "<highlight>",
+    "choice3": "<u>",
+    "choice4": "<strong>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines inserted text?",
+    "choice1": "<ins>",
+    "choice2": "<insert>",
+    "choice3": "<add>",
+    "choice4": "<new>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines deleted text?",
+    "choice1": "<del>",
+    "choice2": "<delete>",
+    "choice3": "<removed>",
+    "choice4": "<strike>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a quotation?",
+    "choice1": "<q>",
+    "choice2": "<blockquote>",
+    "choice3": "Both <q> and <blockquote>",
+    "choice4": "<quote>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag defines a long quotation?",
+    "choice1": "<q>",
+    "choice2": "<blockquote>",
+    "choice3": "<quote>",
+    "choice4": "<long>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag defines a short inline quote?",
+    "choice1": "<q>",
+    "choice2": "<quote>",
+    "choice3": "<blockquote>",
+    "choice4": "<short>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a citation?",
+    "choice1": "<cite>",
+    "choice2": "<citation>",
+    "choice3": "<source>",
+    "choice4": "<ref>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines computer code?",
+    "choice1": "<code>",
+    "choice2": "<pre>",
+    "choice3": "<kbd>",
+    "choice4": "<samp>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines preformatted text?",
+    "choice1": "<pre>",
+    "choice2": "<code>",
+    "choice3": "<text>",
+    "choice4": "<formatted>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines keyboard input?",
+    "choice1": "<kbd>",
+    "choice2": "<key>",
+    "choice3": "<input>",
+    "choice4": "<code>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines sample output?",
+    "choice1": "<samp>",
+    "choice2": "<output>",
+    "choice3": "<result>",
+    "choice4": "<code>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a variable?",
+    "choice1": "<var>",
+    "choice2": "<variable>",
+    "choice3": "<math>",
+    "choice4": "<code>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a division or section?",
+    "choice1": "<div>",
+    "choice2": "<section>",
+    "choice3": "<span>",
+    "choice4": "All of the above",
+    "answer": 4
+  },
+  {
+    "question": "Which tag defines a span of inline text?",
+    "choice1": "<div>",
+    "choice2": "<span>",
+    "choice3": "<section>",
+    "choice4": "<inline>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag defines a header for a page or section?",
+    "choice1": "<header>",
+    "choice2": "<head>",
+    "choice3": "<h1>",
+    "choice4": "All of the above",
+    "answer": 4
+  },
+  {
+    "question": "Which tag defines a footer?",
+    "choice1": "<footer>",
+    "choice2": "<bottom>",
+    "choice3": "<foot>",
+    "choice4": "<end>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines navigation links?",
+    "choice1": "<nav>",
+    "choice2": "<navigate>",
+    "choice3": "<navigation>",
+    "choice4": "<menu>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines an article?",
+    "choice1": "<article>",
+    "choice2": "<post>",
+    "choice3": "<section>",
+    "choice4": "<div>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines self-contained content?",
+    "choice1": "<div>",
+    "choice2": "<span>",
+    "choice3": "<article>",
+    "choice4": "<section>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag defines side content like a sidebar?",
+    "choice1": "<aside>",
+    "choice2": "<sidebar>",
+    "choice3": "<side>",
+    "choice4": "<panel>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag groups a figure with its caption?",
+    "choice1": "<figure>",
+    "choice2": "<img>",
+    "choice3": "<div>",
+    "choice4": "<group>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a figure caption?",
+    "choice1": "<caption>",
+    "choice2": "<figcaption>",
+    "choice3": "<figure>",
+    "choice4": "<desc>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag defines a definition list?",
+    "choice1": "<dl>",
+    "choice2": "<ol>",
+    "choice3": "<ul>",
+    "choice4": "<list>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a definition term?",
+    "choice1": "<dt>",
+    "choice2": "<dd>",
+    "choice3": "<dl>",
+    "choice4": "<term>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a definition description?",
+    "choice1": "<dt>",
+    "choice2": "<dd>",
+    "choice3": "<desc>",
+    "choice4": "<definition>",
+    "answer": 2
+  },
+  {
+    "question": "Which attribute gives a unique ID to an element?",
+    "choice1": "class",
+    "choice2": "id",
+    "choice3": "name",
+    "choice4": "style",
+    "answer": 2
+  },
+  {
+    "question": "Which attribute assigns a class to an element?",
+    "choice1": "id",
+    "choice2": "class",
+    "choice3": "type",
+    "choice4": "style",
+    "answer": 2
+  },
+  {
+    "question": "Which attribute specifies a title for an element?",
+    "choice1": "title",
+    "choice2": "alt",
+    "choice3": "label",
+    "choice4": "name",
+    "answer": 1
+  },
+  {
+    "question": "Which attribute specifies alternate text for an image?",
+    "choice1": "alt",
+    "choice2": "src",
+    "choice3": "title",
+    "choice4": "href",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a hyperlink to an email?",
+    "choice1": "<a href='mailto:email@example.com'>",
+    "choice2": "<email>email@example.com</email>",
+    "choice3": "<a href='email@example.com'>",
+    "choice4": "<mail>email@example.com</mail>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a hyperlink that opens in a new tab?",
+    "choice1": "<a href='url' target='_blank'>",
+    "choice2": "<a href='url' new='true'>",
+    "choice3": "<a href='url' open='new'>",
+    "choice4": "<a href='url' window='new'>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a form?",
+    "choice1": "<form>",
+    "choice2": "<input>",
+    "choice3": "<data>",
+    "choice4": "<entry>",
+    "answer": 1
+  },
+  
+  {
+    "question": "Which tag links to an external resource like CSS?",
+    "choice1": "<link>",
+    "choice2": "<css>",
+    "choice3": "<style>",
+    "choice4": "<import>",
+    "answer": 1
+  },
+  {
+    "question": "Which attribute in <link> specifies the relationship?",
+    "choice1": "href",
+    "choice2": "src",
+    "choice3": "rel",
+    "choice4": "type",
+    "answer": 3
+  },
+  {
+    "question": "Which attribute specifies the character encoding?",
+    "choice1": "charset",
+    "choice2": "encoding",
+    "choice3": "lang",
+    "choice4": "type",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines the language of the document?",
+    "choice1": "<html lang='en'>",
+    "choice2": "<lang>",
+    "choice3": "<language>",
+    "choice4": "<meta>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a container for SVG graphics?",
+    "choice1": "<svg>",
+    "choice2": "<canvas>",
+    "choice3": "<graphic>",
+    "choice4": "<vector>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a container for dynamic graphics (e.g., JavaScript)?",
+    "choice1": "<canvas>",
+    "choice2": "<svg>",
+    "choice3": "<draw>",
+    "choice4": "<graphic>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a header cell in a table?",
+    "choice1": "<th>",
+    "choice2": "<td>",
+    "choice3": "<tr>",
+    "choice4": "<head>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a table footer?",
+    "choice1": "<tfoot>",
+    "choice2": "<footer>",
+    "choice3": "<bottom>",
+    "choice4": "<end>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a heading level 1?",
+    "choice1": "<h1>",
+    "choice2": "<heading>",
+    "choice3": "<head>",
+    "choice4": "<title>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a generic container for flow content?",
+    "choice1": "<div>",
+    "choice2": "<span>",
+    "choice3": "<container>",
+    "choice4": "<section>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a small piece of inline content?",
+    "choice1": "<span>",
+    "choice2": "<div>",
+    "choice3": "<small>",
+    "choice4": "<inline>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a thematic break between paragraphs?",
+    "choice1": "<hr>",
+    "choice2": "<br>",
+    "choice3": "<break>",
+    "choice4": "<line>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a quoted section of another source?",
+    "choice1": "<blockquote>",
+    "choice2": "<q>",
+    "choice3": "<quote>",
+    "choice4": "<citation>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines the base URL for all relative links?",
+    "choice1": "<base>",
+    "choice2": "<link>",
+    "choice3": "<url>",
+    "choice4": "<home>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a text input field?",
+    "choice1": "<input type='text'>",
+    "choice2": "<text>",
+    "choice3": "<textfield>",
+    "choice4": "<input>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a password input field?",
+    "choice1": "<input type='password'>",
+    "choice2": "<password>",
+    "choice3": "<input>",
+    "choice4": "<secret>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a checkbox?",
+    "choice1": "<input type='check'>",
+    "choice2": "<checkbox>",
+    "choice3": "<input type='checkbox'>",
+    "choice4": "<check>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag defines a radio button?",
+    "choice1": "<input type='radio'>",
+    "choice2": "<radio>",
+    "choice3": "<input>",
+    "choice4": "<option>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a dropdown list?",
+    "choice1": "<select>",
+    "choice2": "<dropdown>",
+    "choice3": "<list>",
+    "choice4": "<menu>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines an option in a dropdown?",
+    "choice1": "<option>",
+    "choice2": "<item>",
+    "choice3": "<choice>",
+    "choice4": "<value>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a submit button?",
+    "choice1": "<input type='submit'>",
+    "choice2": "<button>",
+    "choice3": "<submit>",
+    "choice4": "Both <input type='submit'> and <button>",
+    "answer": 4
+  },
+  {
+    "question": "Which tag defines a textarea?",
+    "choice1": "<textarea>",
+    "choice2": "<text>",
+    "choice3": "<input type='text'>",
+    "choice4": "<textbox>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a label for an input?",
+    "choice1": "<label>",
+    "choice2": "<legend>",
+    "choice3": "<title>",
+    "choice4": "<text>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag groups related form elements?",
+    "choice1": "<fieldset>",
+    "choice2": "<group>",
+    "choice3": "<div>",
+    "choice4": "<formgroup>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag defines a caption for a fieldset?",
+    "choice1": "<legend>",
+    "choice2": "<caption>",
+    "choice3": "<title>",
+    "choice4": "<header>",
+    "answer": 1
+  },
+ {
+    "question": "Which tag defines a caption for a fieldset?",
+    "choice1": "<legend>",
+    "choice2": "<caption>",
+    "choice3": "<title>",
+    "choice4": "<header>",
+    "answer": 1
+  },
+  {
+    "question": "What does HTML stand for?",
+    "choice1": "Hyper Text Markup Language",
+    "choice2": "High Tech Modern Language",
+    "choice3": "Hyper Transfer Markup Language",
+    "choice4": "Home Tool Management Language",
+    "answer": 1
+  },
+  {
+    "question": "Which tag is used to create a line break?",
+    "choice1": "<lb>",
+    "choice2": "<break>",
+    "choice3": "<br>",
+    "choice4": "<hr>",
+    "answer": 3
+  },
+  {
+    "question": "Which attribute specifies an alternate text for an image?",
+    "choice1": "title",
+    "choice2": "src",
+    "choice3": "alt",
+    "choice4": "href",
+    "answer": 3
+  },
+  {
+    "question": "Which tag is used to define an unordered list?",
+    "choice1": "<ol>",
+    "choice2": "<dl>",
+    "choice3": "<ul>",
+    "choice4": "<list>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag creates a hyperlink?",
+    "choice1": "<link>",
+    "choice2": "<a>",
+    "choice3": "<href>",
+    "choice4": "<url>",
+    "answer": 2
+  },
+  {
+    "question": "Which input type is used for a checkbox?",
+    "choice1": "check",
+    "choice2": "box",
+    "choice3": "input-check",
+    "choice4": "checkbox",
+    "answer": 4
+  },
+  {
+    "question": "Which tag defines a table row?",
+    "choice1": "<table>",
+    "choice2": "<tr>",
+    "choice3": "<td>",
+    "choice4": "<th>",
+    "answer": 2
+  },
+  {
+    "question": "Which HTML5 element represents a self-contained article?",
+    "choice1": "<section>",
+    "choice2": "<div>",
+    "choice3": "<article>",
+    "choice4": "<post>",
+    "answer": 3
+  },
+  {
+    "question": "Which attribute makes a form input required?",
+    "choice1": "mandatory",
+    "choice2": "validate",
+    "choice3": "must",
+    "choice4": "required",
+    "answer": 4
+  },
+  {
+    "question": "Which tag is used for the main content of a page?",
+    "choice1": "<body>",
+    "choice2": "<main>",
+    "choice3": "<content>",
+    "choice4": "<section>",
+    "answer": 2
+  },
+    {
+    "question": "Which tag is used to define the document's title, displayed in the browser tab?",
+    "choice1": "<header>",
+    "choice2": "<head>",
+    "choice3": "<title>",
+    "choice4": "<h1>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag is used to embed an image in a webpage?",
+    "choice1": "<img>",
+    "choice2": "<image>",
+    "choice3": "<picture>",
+    "choice4": "<src>",
+    "answer": 1
+  },
+  {
+    "question": "Which attribute specifies the source of an image?",
+    "choice1": "href",
+    "choice2": "alt",
+    "choice3": "src",
+    "choice4": "link",
+    "answer": 3
+  },
+  {
+    "question": "Which tag defines a paragraph in HTML?",
+    "choice1": "<p>",
+    "choice2": "<para>",
+    "choice3": "<text>",
+    "choice4": "<pg>",
+    "answer": 1
+  },
+  {
+    "question": "Which tag is used to define a header for a document or section?",
+    "choice1": "<top>",
+    "choice2": "<header>",
+    "choice3": "<head>",
+    "choice4": "<h1>",
+    "answer": 2
+  },
+  {
+    "question": "Which tag defines a hyperlink that links to an email address?",
+    "choice1": "<a href='call:+123'>",
+    "choice2": "<a href='email:john@example.com'>",
+    "choice3": "<a href='mailto:john@example.com'>",
+    "choice4": "<a href='send:john@example.com'>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag is used to define a drop-down list?",
+    "choice1": "<input>",
+    "choice2": "<list>",
+    "choice3": "<select>",
+    "choice4": "<dropdown>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag is used to define a section in a document?",
+    "choice1": "<div>",
+    "choice2": "<section>",
+    "choice3": "<article>",
+    "choice4": "<block>",
+    "answer": 2
+  },
+  {
+    "question": "What is the correct HTML for creating a text input field?",
+    "choice1": "<textfield>",
+    "choice2": "<text>",
+    "choice3": "<input type='text'>",
+    "choice4": "<input type='textfield'>",
+    "answer": 3
+  },
+  {
+    "question": "Which tag is used to define a list item?",
+    "choice1": "<li>",
+    "choice2": "<item>",
+    "choice3": "<list>",
+    "choice4": "<ol>",
+    "answer": 1
+  }
+ 
+ 
+  
+]
